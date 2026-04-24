@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="title_edit_note">Редактирование заметки</string>
+
+    <string name="hint_title">Заголовок</string>
+    <string name="hint_body">Текст заметки</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+
+    <string name="confirm_delete_title">Удалить заметку?</string>
+    <string name="confirm_delete_msg">«%1$s» будет удалена безвозвратно.</string>
+
+    <string name="empty_hint">Пока нет заметок. Нажмите «+», чтобы создать.</string>
+
+    <string name="error_title_required">Заголовок обязателен</string>
+    <string name="msg_created">Заметка создана</string>
+    <string name="msg_updated">Заметка обновлена</string>
+
+    <string name="cd_notes_list">Список заметок</string>
+    <string name="cd_add_note">Создать новую заметку</string>
+</resources>
